@@ -1,0 +1,101 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#addBtn{
+    width:100%;
+    background:#007bff;
+    color:white;
+    margin-bottom:10px;
+}
+
+.top-buttons{
+    display:flex;
+    gap:10px;
+    margin-bottom:10px;
+}
+
+#exportBtn{
+    background:green;
+    color:white;
+}
+
+#darkBtn{
+    background:black;
+    color:white;
+}
+
+.student-card{
+    background:#f8f9fa;
+    padding:15px;
+    margin-top:10px;
+    border-radius:8px;
+}
+
+.editBtn{
+    background:orange;
+    color:white;
+    margin-right:10px;
+}
+
+.deleteBtn{
+    background:red;
+    color:white;
+}
+
+.dark{
+    background:#121212;
+}
+
+.dark .container{
+    background:#1e1e1e;
+    color:white;
+}
+
+.dark input{
+    background:#333;
+    color:white;
+}
+
+.dark .student-card{
+    background:#2d2d2d;
+}

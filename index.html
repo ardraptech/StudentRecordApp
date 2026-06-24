@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Record Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Record Management</h1>
+
+    <input type="text" id="studentName" placeholder="Student Name">
+
+    <input type="number" id="rollNo" placeholder="Roll Number">
+
+    <input type="text" id="studentClass" placeholder="Class">
+
+    <button id="addBtn">➕ Add Student</button>
+
+    <input type="text" id="searchInput" placeholder="🔍 Search Student">
+
+    <div class="top-buttons">
+        <button id="exportBtn">📄 Export CSV</button>
+        <button id="darkBtn">🌙 Dark Mode</button>
+    </div>
+
+    <h3 id="totalStudents">Total Students: 0</h3>
+
+    <div id="studentList"></div>
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
